@@ -1,0 +1,112 @@
+https://www.perplexity.ai/session/e4f864a5-6917-453d-b67b-f5a19b365c36
+# Caso: ingreso a 1.º año, acompañar para no perder estudiantes
+
+*(Escuela, curso y estudiantes ficticios.)*
+
+Sos preceptor/a de **1.º año B**, turno mañana, de la Escuela Secundaria "Tres Fronteras". El curso tiene **32 estudiantes**, que llegaron este año desde distintas escuelas primarias.
+
+A mitad del ciclo lectivo, notás que varios estudiantes tienen dificultades para adaptarse y que **3 de ellos acumulan 8 o más ausencias consecutivas** en el último mes. La dirección te pide un **dossier** para la reunión del equipo docente: una investigación, un informe y una presentación, con una recomendación de acciones de acompañamiento para sostener las trayectorias escolares.
+
+Como preceptor/a, sos quien está más cerca de los estudiantes en el día a día y quien suele detectar primero las señales de alerta.
+
+> Todo es **ficticio**. Los datos están en `datos_base.md`.# Datos base del caso (ficticios)
+
+## El curso
+- Curso: 1.º año B, turno mañana
+- Estudiantes: **32**
+- Estudiantes con 8 o más ausencias consecutivas en el último mes: **3**
+
+## Encuesta anónima interna (32 respuestas)
+
+**Pregunta 1: ¿Cómo te sentís en la escuela secundaria?**
+| Respuesta | Estudiantes | Porcentaje |
+|---|---|---|
+| Muy bien | 10 | 31 % |
+| Bien | 12 | 38 % |
+| Regular | 7 | 22 % |
+| Mal | 3 | 9 % |
+
+**Pregunta 2: ¿Qué es lo que más te cuesta?**
+| Respuesta | Estudiantes | Porcentaje |
+|---|---|---|
+| Organizarme con tantas materias | 13 | 41 % |
+| Entender las clases | 7 | 22 % |
+| Hacer amigos e integrarme | 6 | 19 % |
+| Llegar a horario o el traslado | 4 | 13 % |
+| Nada en particular | 2 | 6 % |
+
+**Pregunta 3: Si tenés un problema en la escuela, ¿a quién recurrís?**
+| Respuesta | Estudiantes | Porcentaje |
+|---|---|---|
+| A mis compañeros | 14 | 44 % |
+| Al preceptor/a | 8 | 25 % |
+| A un docente | 5 | 16 % |
+| A nadie | 5 | 16 % |
+
+## Cómo usar estos datos
+Usalos tal cual. Los porcentajes están redondeados y pueden no sumar exactamente 100 %.# Dossier: acompañar el ingreso de 1.º B para sostener las trayectorias
+
+## 1. Investigación: qué dice el marco de referencia
+
+- **Alerta temprana.** Los sistemas provinciales de alerta temprana usan inasistencias, calificaciones en Lengua y Matemática y sobreedad para detectar estudiantes en riesgo de interrumpir su trayectoria. Los preceptores y equipos directivos atienden esas alertas. En Entre Ríos, el 21% de los estudiantes interrumpe su trayectoria en la secundaria. [cge.entrerios.gov](https://cge.entrerios.gov.ar/2025/09/el-cge-amplia-la-cobertura-del-sistema-de-alerta-temprana-en-escuelas-secundarias/)
+- **Umbrales claros.** Las orientaciones del CGE de Entre Ríos recomiendan fijar criterios, como un número de inasistencias consecutivas o un porcentaje mensual. Cuando se supera el umbral, debe haber una intervención institucional y no solo un registro pasivo. [cge.entrerios.gov](https://cge.entrerios.gov.ar/wp-content/uploads/2026/08/Docentes-Ausentismo-y-Aprendizajes-Hablemos-de.pdf)
+- **Protocolo de revinculación.** Incluye escucha sin juicio, comunicación oportuna con la familia y acompañamiento sostenido. El seguimiento continúa después de la primera conversación. [cge.entrerios.gov](https://cge.entrerios.gov.ar/wp-content/uploads/2026/08/Docentes-Ausentismo-y-Aprendizajes-Hablemos-de.pdf)
+- **Antecedente nacional.** El programa Asistiré preveía asistencia digital con alertas por ausentismo reiterado, a cargo del preceptor de cada curso. [bnm.me.gov](http://www.bnm.me.gov.ar/giga1/documentos/EL006302.pdf)
+- **Transición primaria-secundaria.** Existen políticas que la organizan en dos partes: una en el último año de primaria y otra en el primer año de secundaria. El primer año concentra repitencia y abandono, y por eso se lo trata como un tramo crítico. [revistakairos](https://revistakairos.org/wp-content/uploads/Politicas-de-transicion-del-nivel-primario-al-nivel-secundario-en-la-provincia-de-Corrientes-Argentina.pdf)
+- **Rol del preceptor.** Algunas provincias, como Mendoza, buscan reconvertir al preceptor en una figura de tutor escolar con formación específica. [prensa.mendoza.gob](https://prensa.mendoza.gob.ar/en-buenos-aires-cornejo-expuso-sobre-el-modelo-educativo-de-mendoza-y-aseguro-que-la-educacion-necesita-seguimiento-personalizado-y-tecnologia-aplicada/)
+
+## 2. Informe: diagnóstico del curso
+
+**Situación general.** 1.º B tiene 32 estudiantes. Tres de ellos (9%) acumulan 8 o más ausencias consecutivas en el último mes. Es el caso más urgente.
+
+**Hallazgos de la encuesta anónima (32 respuestas):**
+
+| Dato | Lectura |
+|---|---|
+| 69% se siente bien o muy bien (10 + 12) | La mayoría está adaptada. |
+| 31% se siente regular o mal (7 + 3 = 10) | Son 10 estudiantes. Es una cifra mayor que los 3 con ausencias. Hay riesgo "silencioso" aún sin faltas. |
+| 41% dice que lo que más le cuesta es organizarse con tantas materias | Es la dificultad principal. Es un problema de organización y no solo de contenidos. |
+| 22% dice que le cuesta entender las clases | Requiere apoyo pedagógico. |
+| 19% dice que le cuesta hacer amigos | Requiere trabajo de integración grupal. |
+| 13% dice que le cuesta llegar a horario o el traslado | Puede relacionarse con ausencias. Conviene revisar los casos. |
+| 44% recurre a sus compañeros | Los pares son la red principal. |
+| 25% recurre al preceptor/a | Es la figura adulta más consultada. |
+| 16% recurre a un docente | |
+| 16% no recurre a nadie (5) | Es el grupo más vulnerable. |
+
+**Cruces a verificar (no surgen de los datos).** La encuesta es anónima. No se puede afirmar que los 3 estudiantes ausentes estén entre quienes dicen "mal" o "a nadie". Tampoco se puede afirmar que respondieron la encuesta, si estuvieron ausentes ese día. Hay que tomarlo como hipótesis y relevarlo con cada caso.
+
+## 3. Recomendación de acciones
+
+**Esta semana (urgente, casos con 8 o más ausencias):**
+1. Registrar las ausencias y avisar a dirección y al equipo de orientación.
+2. Contactar a cada familia por teléfono o visita, sin tono de reproche. Preguntar causas: salud, traslado, trabajo, conflictos con pares, desánimo.
+3. Designar a un adulto referente por estudiante, con un seguimiento posterior a la primera conversación.
+4. Preparar un plan de regreso: tareas priorizadas, un compañero de apoyo y una reunión de reingreso.
+
+**Próximas 4 a 6 semanas (todo el curso):**
+- Definir un umbral de alerta propio. Por ejemplo, 3 faltas consecutivas disparan un llamado y 5 disparan una reunión con la familia.
+- Enseñar organización: agenda semanal compartida, calendario de entregas y tutoría breve de técnicas de estudio. Responde al 41% que se siente desbordado.
+- Pedir al equipo docente que acuerde las fechas de evaluaciones y trabajos, para evitar acumulaciones.
+- Ofrecer apoyo pedagógico en Lengua y Matemática a quienes no entienden las clases (22%).
+- Hacer dinámicas de integración y asignar "compañeros tutores" en los talleres. Esto apoya al 19% que no logra integrarse y aprovecha que los pares son la red principal.
+- Atender el traslado: consultar los casos de llegadas tarde (13%) y evaluar tolerancia horaria o contacto con transporte.
+
+**Para ampliar la red de apoyo:**
+- Reforzar mi presencia como referente visible (recreos, entrada) para que la consulta al preceptor suba del 25%.
+- Pedir a los docentes que identifiquen a un estudiante que pueda estar aislado, para llegar a los 5 que "no recurren a nadie".
+- Repetir la encuesta en 2 meses para medir cambios.
+
+**Indicadores de seguimiento:** reingreso de los 3 estudiantes, ausentismo mensual del curso, porcentaje que se siente "regular o mal" y porcentaje que "no recurre a nadie".
+
+## 4. Presentación: guion de 7 diapositivas
+
+1. **Título y pedido.** "1.º B: acompañar para no perder estudiantes".
+2. **Situación.** 32 estudiantes, 3 con 8 o más ausencias consecutivas.
+3. **Qué dice la evidencia.** La alerta temprana, los umbrales y la revinculación funcionan si hay intervención y seguimiento. Incluir el dato de que el 21% interrumpe en Entre Ríos. [cge.entrerios.gov](https://cge.entrerios.gov.ar/2025/09/el-cge-amplia-la-cobertura-del-sistema-de-alerta-temprana-en-escuelas-secundarias/)
+4. **Qué dicen los estudiantes.** Gráfico de las 3 preguntas. Mensaje central: el 31% se siente regular o mal, y el 41% se siente desorganizado.
+5. **Hallazgo clave.** Los pares son la red principal (44%) y el 16% no tiene a quién acudir.
+6. **Plan de acción.** Urgente (3 casos), organización y apoyo, integración y red.
+7. **Pedido al equipo docente y seguimiento.** Acordar calendario de evaluaciones, adulto referente por caso, reunión de revisión en 30 días e indicadores.
+
+Los datos son ficticios. Las fuentes provinciales son un marco de referencia y no una evaluación de esta escuela.
